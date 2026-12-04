@@ -1,0 +1,9 @@
+{
+	"compilerOptions": {
+		"module": "preserve",
+		"strict": true,
+		"noEmit": true,
+		"lib": ["esnext"],
+		"paths": { "lib": ["./lib.ts"] }
+	}
+}
